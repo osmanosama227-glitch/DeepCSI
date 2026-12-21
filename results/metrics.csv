@@ -1,0 +1,7 @@
+method,compression_ratio,latent_dim,nmse_db_mean,nmse_db_std,beamforming_gain_mean,beamforming_gain_std,beamforming_loss_db,inference_ms,scalar_reduction_percent
+DeepCSI,4,512,-38.44,4.32,0.9998,0.0002,-0.0,0.851,75.0
+DeepCSI,16,128,-38.36,4.21,0.9998,0.0002,-0.0,0.679,93.75
+DeepCSI,32,64,-38.0,3.82,0.9998,0.0002,-0.0,0.841,96.88
+DCT Baseline,4,512,-49.52,4.28,1.0,0.0,-0.0,0.183,75.0
+DCT Baseline,16,128,-42.52,4.29,0.9999,0.0001,-0.0,0.168,93.75
+DCT Baseline,32,64,-40.92,4.31,0.9999,0.0001,-0.0,0.167,96.88

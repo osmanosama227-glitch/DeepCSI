@@ -1,0 +1,24 @@
+services:
+  backend:
+    build: .
+    command: ["uvicorn", "backend.app:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    environment:
+      DEEPCSI_CORS_ORIGINS: "http://localhost:8501,http://127.0.0.1:8501"
+    volumes:
+      - ./models/weights:/app/models/weights:ro
+      - ./data/processed:/app/data/processed:ro
+      - ./results:/app/results:ro
+
+  frontend:
+    build: .
+    command: ["streamlit", "run", "frontend/app.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    ports:
+      - "8501:8501"
+    environment:
+      DEEPCSI_BACKEND_URL: "http://backend:8000"
+    volumes:
+      - ./results:/app/results:ro
+    depends_on:
+      - backend
