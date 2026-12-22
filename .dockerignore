@@ -3,5 +3,3 @@
 __pycache__
 *.py[cod]
 data/processed
-models/weights
-results

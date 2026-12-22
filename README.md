@@ -3,6 +3,7 @@
 > **Context:** Orange × Nokia summer program prototype (11-member team)
 > **Stack:** Python, PyTorch, FastAPI, Streamlit, Plotly, NumPy, SciPy
 > **Data:** synthetic, 3GPP-inspired angular-delay CSI — **not** real Nokia/Orange network measurements
+> **Live demo:** https://osman2005-deepcsi.hf.space (Gradio interface in `app.py`, same models/metrics)
 
 DeepCSI is a research prototype for compressing Channel State Information (CSI)
 feedback in FDD massive MIMO. A CNN autoencoder compresses a `2 × 32 × 32`

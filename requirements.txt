@@ -10,3 +10,4 @@ plotly>=5.13.0
 pytest>=7.0.0
 pandas>=1.5.0
 matplotlib>=3.6.0
+gradio>=4.0.0  # only needed for app.py (live-demo interface)
